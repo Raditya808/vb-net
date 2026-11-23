@@ -1,0 +1,9 @@
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\bin\Debug\PRAKTEK1.exe
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\bin\Debug\PRAKTEK1.pdb
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\bin\Debug\PRAKTEK1.xml
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\obj\x86\Debug\PRAKTEK1.frmLatihan.resources
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\obj\x86\Debug\PRAKTEK1.Resources.resources
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\obj\x86\Debug\PRAKTEK1.vbproj.GenerateResource.Cache
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\obj\x86\Debug\PRAKTEK1.exe
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\obj\x86\Debug\PRAKTEK1.xml
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK1\PRAKTEK1\obj\x86\Debug\PRAKTEK1.pdb

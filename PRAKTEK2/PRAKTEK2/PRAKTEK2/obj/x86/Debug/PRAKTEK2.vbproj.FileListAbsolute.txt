@@ -1,0 +1,18 @@
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\bin\Debug\PRAKTEK2.exe
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\bin\Debug\PRAKTEK2.pdb
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\bin\Debug\PRAKTEK2.xml
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.frmBiodata.resources
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.Resources.resources
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.vbproj.GenerateResource.Cache
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.exe
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.xml
+C:\Users\LAB TERPADU\Documents\Muhammad Raditya Rmadhan S12455059\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.pdb
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.exe
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.xml
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.pdb
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\bin\Debug\PRAKTEK2.exe
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\bin\Debug\PRAKTEK2.pdb
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\bin\Debug\PRAKTEK2.xml
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.frmBiodata.resources
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.Resources.resources
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK2\PRAKTEK2\PRAKTEK2\obj\x86\Debug\PRAKTEK2.vbproj.GenerateResource.Cache
