@@ -24,13 +24,13 @@ Partial Class Form1
     Private Sub InitializeComponent()
         Me.lbl_form = New System.Windows.Forms.Label()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
-        Me.str_checkbox = New System.Windows.Forms.CheckBox()
         Me.underline_chckbox = New System.Windows.Forms.CheckBox()
+        Me.str_checkbox = New System.Windows.Forms.CheckBox()
         Me.GroupBox2 = New System.Windows.Forms.GroupBox()
-        Me.Rgular_btn = New System.Windows.Forms.RadioButton()
-        Me.italic_btn = New System.Windows.Forms.RadioButton()
-        Me.bold_btn = New System.Windows.Forms.RadioButton()
         Me.bold_italic_btn = New System.Windows.Forms.RadioButton()
+        Me.bold_btn = New System.Windows.Forms.RadioButton()
+        Me.italic_btn = New System.Windows.Forms.RadioButton()
+        Me.Rgular_btn = New System.Windows.Forms.RadioButton()
         Me.GroupBox1.SuspendLayout()
         Me.GroupBox2.SuspendLayout()
         Me.SuspendLayout()
@@ -55,16 +55,6 @@ Partial Class Form1
         Me.GroupBox1.TabStop = False
         Me.GroupBox1.Text = "Font Style"
         '
-        'str_checkbox
-        '
-        Me.str_checkbox.AutoSize = True
-        Me.str_checkbox.Location = New System.Drawing.Point(25, 38)
-        Me.str_checkbox.Name = "str_checkbox"
-        Me.str_checkbox.Size = New System.Drawing.Size(84, 21)
-        Me.str_checkbox.TabIndex = 0
-        Me.str_checkbox.Text = "strikeout"
-        Me.str_checkbox.UseVisualStyleBackColor = True
-        '
         'underline_chckbox
         '
         Me.underline_chckbox.AutoSize = True
@@ -74,6 +64,16 @@ Partial Class Form1
         Me.underline_chckbox.TabIndex = 1
         Me.underline_chckbox.Text = "underline"
         Me.underline_chckbox.UseVisualStyleBackColor = True
+        '
+        'str_checkbox
+        '
+        Me.str_checkbox.AutoSize = True
+        Me.str_checkbox.Location = New System.Drawing.Point(25, 38)
+        Me.str_checkbox.Name = "str_checkbox"
+        Me.str_checkbox.Size = New System.Drawing.Size(84, 21)
+        Me.str_checkbox.TabIndex = 0
+        Me.str_checkbox.Text = "strikeout"
+        Me.str_checkbox.UseVisualStyleBackColor = True
         '
         'GroupBox2
         '
@@ -88,27 +88,16 @@ Partial Class Form1
         Me.GroupBox2.TabStop = False
         Me.GroupBox2.Text = "Gaya teks"
         '
-        'Rgular_btn
+        'bold_italic_btn
         '
-        Me.Rgular_btn.AutoSize = True
-        Me.Rgular_btn.Location = New System.Drawing.Point(17, 38)
-        Me.Rgular_btn.Name = "Rgular_btn"
-        Me.Rgular_btn.Size = New System.Drawing.Size(79, 21)
-        Me.Rgular_btn.TabIndex = 0
-        Me.Rgular_btn.TabStop = True
-        Me.Rgular_btn.Text = "Regular"
-        Me.Rgular_btn.UseVisualStyleBackColor = True
-        '
-        'italic_btn
-        '
-        Me.italic_btn.AutoSize = True
-        Me.italic_btn.Location = New System.Drawing.Point(17, 83)
-        Me.italic_btn.Name = "italic_btn"
-        Me.italic_btn.Size = New System.Drawing.Size(57, 21)
-        Me.italic_btn.TabIndex = 1
-        Me.italic_btn.TabStop = True
-        Me.italic_btn.Text = "Italic"
-        Me.italic_btn.UseVisualStyleBackColor = True
+        Me.bold_italic_btn.AutoSize = True
+        Me.bold_italic_btn.Location = New System.Drawing.Point(17, 159)
+        Me.bold_italic_btn.Name = "bold_italic_btn"
+        Me.bold_italic_btn.Size = New System.Drawing.Size(89, 21)
+        Me.bold_italic_btn.TabIndex = 3
+        Me.bold_italic_btn.TabStop = True
+        Me.bold_italic_btn.Text = "Bold Italic"
+        Me.bold_italic_btn.UseVisualStyleBackColor = True
         '
         'bold_btn
         '
@@ -121,16 +110,27 @@ Partial Class Form1
         Me.bold_btn.Text = "Bold"
         Me.bold_btn.UseVisualStyleBackColor = True
         '
-        'bold_italic_btn
+        'italic_btn
         '
-        Me.bold_italic_btn.AutoSize = True
-        Me.bold_italic_btn.Location = New System.Drawing.Point(17, 159)
-        Me.bold_italic_btn.Name = "bold_italic_btn"
-        Me.bold_italic_btn.Size = New System.Drawing.Size(89, 21)
-        Me.bold_italic_btn.TabIndex = 3
-        Me.bold_italic_btn.TabStop = True
-        Me.bold_italic_btn.Text = "Bold Italic"
-        Me.bold_italic_btn.UseVisualStyleBackColor = True
+        Me.italic_btn.AutoSize = True
+        Me.italic_btn.Location = New System.Drawing.Point(17, 83)
+        Me.italic_btn.Name = "italic_btn"
+        Me.italic_btn.Size = New System.Drawing.Size(57, 21)
+        Me.italic_btn.TabIndex = 1
+        Me.italic_btn.TabStop = True
+        Me.italic_btn.Text = "Italic"
+        Me.italic_btn.UseVisualStyleBackColor = True
+        '
+        'Rgular_btn
+        '
+        Me.Rgular_btn.AutoSize = True
+        Me.Rgular_btn.Location = New System.Drawing.Point(17, 38)
+        Me.Rgular_btn.Name = "Rgular_btn"
+        Me.Rgular_btn.Size = New System.Drawing.Size(79, 21)
+        Me.Rgular_btn.TabIndex = 0
+        Me.Rgular_btn.TabStop = True
+        Me.Rgular_btn.Text = "Regular"
+        Me.Rgular_btn.UseVisualStyleBackColor = True
         '
         'Form1
         '

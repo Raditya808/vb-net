@@ -8,3 +8,4 @@ C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK 4 RADIO BUTTON\Window
 C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK 4 RADIO BUTTON\WindowsApplication1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.xml
 C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK 4 RADIO BUTTON\WindowsApplication1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.pdb
 C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK 4 RADIO BUTTON\WindowsApplication1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.Form2.resources
+C:\Users\userkorlantas74\Ini_file\mc visual studio\PRAKTEK 4 RADIO BUTTON\WindowsApplication1\WindowsApplication1\obj\x86\Debug\WindowsApplication1.vbprojResolveAssemblyReference.cache
